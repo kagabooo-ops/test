@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+<meta name="viewport" content="width=1200" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<link rel="stylesheet" href="./css/common.css" type="text/css" />
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="./js/common.js"></script>
+
+<!-- スムーズスクロール部分の記述 -->
+<script>
+$(function(){
+   // #で始まるアンカーをクリックした場合に処理
+   $('a[href^=#]').click(function() {
+      // スクロールの速度
+      var speed = 400; // ミリ秒
+      // アンカーの値取得
+      var href= $(this).attr("href");
+      // 移動先を取得
+      var target = $(href == "#" || href == "" ? 'html' : href);
+      // 移動先を数値で取得
+      var position = target.offset().top;
+      // スムーススクロール
+      $('body,html').animate({scrollTop:position}, speed, 'swing');
+      return false;
+   });
+});
+</script>
+<title></title>
+<!--[if lt IE 7]>
+<script src="http://ie7-js.googlecode.com/svn/version/2.0(beta3)/IE7.js" type="text/javascript"></script>
+<![endif]-->
+</head>
+<body>
+<div id="top">
+	<div id="header">
+		<h1>保守資料</h1>
+		<div id="pr">
+         <p>カテゴリ</p>
+		<!-- /#pr --></div>
+	<!-- /#header --></div>
+	<div id="menu">
+	<ul>
+		<li><a href="#t00">ルート</a></li>
+		<li><a href="#t01">地下埋設物</a></li>
+		<li><a href="#t02">RS</a></li>
+		<li><a href="#t03">高速道路橋梁</a></li>
+		<li><a href="#t04">　</a></li>
+		<li style="border-left: none;"><a href="#t05">　</a></li>
+		<li><a href="#t06">　</a></li>
+		<li><a href="#t07">　</a></li>
+		<li><a href="#t08">　</a></li>
+		<li><a href="#t09">　</a></li>
+	</ul>
+	</div>
+	
+	<div id="topicPath">
+		ホーム &raquo; カテゴリ &raquo; ページ
+	<!-- /#topicPath --></div>
+	<div id="contents">
+		<div id="main">
+			<h3>リスト</h3>
+
+			<h4>ルート</h4>
+			<h5 id="t00"></h5>
+				<ul>
+				<li><a href="./route.html">基幹ルート</a></li>
+				<li><a href="./access.html">アクセスルート</a></li>
+				</ul>
+
+			<h4>地下埋設物</h4>
+			<h5 id="t01">埋設物照会確認用</h5>
+				<ul>
+				<li><a href="./maisetsu/osaka.html">大阪市内</a></li>
+				<li><a href="./maisetsu/osakasoto.html">大阪市外</a></li>
+				<li><a href="./maisetsu/kyoto.html">京都府</a></li>
+				<li><a href="./maisetsu/hyogo.html">兵庫県</a></li>
+				<li><a href="./maisetsu/nara.html">奈良県</a></li>
+				<li><a href="./maisetsu/shiga.html">滋賀県</a></li>
+				<li><a href="./maisetsu/wakayama.html">和歌山県</a></li>
+				</ul>
+
+			<h4>RS</h4>
+			<h5 id="t02">RSアクセスルート</h5>
+				<ul>
+				<li><a href="./rs/tarumi.html">垂水RS</a></li>
+				<li><a href="./rs/mikihigashi.html">三木東RS</a></li>
+				<li><a href="./rs/himejinishi.html">姫路西RS</a></li>
+				<li><a href="./rs/kishiwada.html">岸和田RS</a></li>
+				<li><a href="./rs/yamatokoriyama.html">大和郡山RS</a></li>
+				<li><a href="./rs/kyotominami.html">京都南RS</a></li>
+				<li><a href="./rs/kyoto2.html">京都第二RS</a></li>
+				<li><a href="./rs/maizuru.html">舞鶴RS</a></li>
+				<li><a href="./rs/kyotamba.html">京丹波RS</a></li>
+				<li><a href="./rs/yabu.html">養父RS</a></li>
+				</ul>
+
+			<h4>高速道路橋梁</h4>
+			<h5 id="t03">添架管路点検</h5>
+				<ul>
+				<li><a href="./bridge/meishin.html">名神高速</a></li>
+				<li><a href="./bridge/kinki.html">近畿道</a></li>
+				<li><a href="./bridge/hanwa.html">阪和道</a></li>
+				<li><a href="./bridge/nishimeihan.html">西名阪道</a></li>
+				<li><a href="./bridge/chugoku.html">中国道</a></li>
+				<li><a href="./bridge/shinmei2.html">第二神明道</a></li>
+				<li><a href="./bridge/sanyo.html">山陽道</a></li>
+				</ul>
+
+		<!-- /#main --></div>
+		<div id="sub">
+        <div class="section">
+			<h3>カテゴリ</h3>
+				<ul>
+				<li><a href="#t00">ルート</a></li>
+				<li><a href="#t01">地下埋設物</a></li>
+				<li><a href="#t02">RS</a></li>
+				<li><a href="#t03">高速道路橋梁</a></li>
+				</ul>
+		<!-- /.section --></div>
+		<!-- /#sub --></div>
+		<div id="pageTop">
+			<a href="#">ページのトップへ戻る</a>
+		<!-- /#pageTop --></div>
+	<!-- /#contents --></div>
+	<div id="footer">
+		<div class="copyright">Copyright &copy; 2022 facilico All Rights Reserved.</div>
+	<!-- /#footer --></div>
+<!-- /#top --></div>
+</body>
+</html>
